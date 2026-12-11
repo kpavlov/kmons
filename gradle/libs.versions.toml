@@ -1,6 +1,6 @@
 [versions]
 bcv = "0.18.2"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.8"
 dokka = "2.3.0"
 kotest = "6.2.5"
 kotlin = "2.2.21"
